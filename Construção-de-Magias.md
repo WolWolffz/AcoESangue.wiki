@@ -1,4 +1,4 @@
-[este capítulo é puramente sugestão. as coisas aqui são apenas para ilustrar as ideias por trás da construção de magias, e devem ser alteradas, remodeladas ou reconstruídas conforme as necessidades do sistema.]
+[este capítulo é puramente sugestão. as coisas aqui são apenas para ilustrar as ideias por trás da construção de magias, e devem ser alteradas, remodeladas ou reconstruídas conforme as necessidades do sistema. Por exemplo, o capítulo está inteiramente referenciando o sistema de gestes, que será abandonado em favor d o sistema de sigilos.]
 
 # Componentes
 Os componentes são os gestos, sons ou objetos, de sacrifício ou não, necessários para canalizar a mana para realizar seu trabalho de manifestação dos efeitos desejados. Esses componentes podem influenciar no custo e no tempo de conjuração de uma magia.
