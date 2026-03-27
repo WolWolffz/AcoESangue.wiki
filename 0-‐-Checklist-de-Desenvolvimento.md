@@ -23,7 +23,8 @@ Checklist de capítulos. Coisas marcadas com * precisam ser criadas ou revisadas
 
 ## ==construção de ficha
 * escolha uma raça
-* *escolha uma classe (falar sobre o sistema de classes físicas e conjuradoras
+* *escolha uma classe
+* *pontos de classe
 * *nível de personagem e de classe (revisar)
 * *atributos principais, secundários e de habilidade (revisar)
 
